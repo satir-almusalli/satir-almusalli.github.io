@@ -390,6 +390,20 @@
                 </div>
               </div>
 
+              <fieldset class="field delivery-type">
+                <legend>طريقة التوصيل</legend>
+                <div class="delivery-type__options">
+                  <label class="delivery-option"><input type="radio" name="deliveryType" value="domicile" checked /> <span>توصيل إلى المنزل</span></label>
+                  <label class="delivery-option"><input type="radio" name="deliveryType" value="stopdesk" /> <span>الاستلام من مكتب التوصيل</span></label>
+                </div>
+              </fieldset>
+
+              <div class="price-box" id="price-box" aria-live="polite">
+                <div class="price-box__row"><span>سعر العرض</span><bdi id="pb-offer">—</bdi></div>
+                <div class="price-box__row"><span>سعر التوصيل</span><bdi id="pb-delivery">اختر الولاية</bdi></div>
+                <div class="price-box__row price-box__total"><span>المجموع</span><bdi id="pb-total">—</bdi></div>
+              </div>
+
               <p class="form__error" id="form-error" hidden role="alert"></p>
               <button class="btn btn--primary btn--full" type="submit">تأكيد الطلب</button>
               </div>
